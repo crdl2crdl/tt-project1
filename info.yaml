@@ -41,3 +41,6 @@ pinout:
   uio[5]: ""
   uio[6]: ""
   uio[7]: ""
+
+# use this
+yaml_version: 6
